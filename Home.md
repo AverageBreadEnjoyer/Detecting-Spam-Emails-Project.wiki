@@ -1,4 +1,4 @@
-Welcome to the Detecting-Spam-Emails-Project wiki! 
+* Welcome to the Detecting-Spam-Emails-Project wiki! 
 
 ## Introduction and Project description
 
@@ -11,7 +11,7 @@ Below are some helpful resources I'm using, not just for this project but also f
 ## Resource List (because searching these up each time sucks)
 
 [WP3 Schools docs](https://www.w3schools.com/python/python_ml_getting_started.asp):  Great for finding syntax and self studying code
-    * [Machine Learning](https://www.w3schools.com/python/python_ml_getting_started.asp)
+  * Machine Learning](https://www.w3schools.com/python/python_ml_getting_started.asp)
     * [Python](https://www.w3schools.com/python/default.asp)
     * [Data Science](https://www.w3schools.com/datascience/default.asp)
 
