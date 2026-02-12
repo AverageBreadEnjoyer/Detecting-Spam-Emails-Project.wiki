@@ -1,5 +1,7 @@
 ## Resource List (because searching these up each time sucks)
 
+* [The page for this project](https://www.geeksforgeeks.org/nlp/detecting-spam-emails-using-tensorflow-in-python/)
+
 * [WP3 Schools docs](https://www.w3schools.com/python/python_ml_getting_started.asp):  Great for finding syntax and self studying code
 
     * [Machine Learning](https://www.w3schools.com/python/python_ml_getting_started.asp)
