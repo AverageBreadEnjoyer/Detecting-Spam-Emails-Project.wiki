@@ -9,6 +9,9 @@ The goal of this project is to create an algortihtim that can detect spam emails
 Below are some helpful resources I'm using, not just for this project but also for studying machine learning in general.
 
 
+Check out these pages for further reading:
+
+
 
 
 
